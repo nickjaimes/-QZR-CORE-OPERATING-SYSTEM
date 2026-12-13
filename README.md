@@ -551,3 +551,11 @@ https://img.shields.io/badge/User%20Satisfaction-96%25-critical.svg
 Join the Revolution: https://qzr-core.org
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `🖥️ QZR CORE OPERATING SYSTEM`
+2. `QZR CORE OS v3.0`
+3. `🚀 QZR CORE OS - FEDORA INTEGRATION`
